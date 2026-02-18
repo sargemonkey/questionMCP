@@ -1,0 +1,34 @@
+{
+  "defaultChannel": "whatsapp",
+  "timeoutSeconds": 300,
+  "pollIntervalSeconds": 5,
+  "throttle": {
+    "maxPerHour": 100,
+    "maxPerDay": 500
+  },
+  "workingHours": {
+    "enabled": false,
+    "startHour": 9,
+    "endHour": 18,
+    "workDays": [1, 2, 3, 4, 5],
+    "timezone": "America/New_York"
+  },
+  "channels": {
+    "whatsapp": {
+      "accountSid": "AC_YOUR_ACCOUNT_SID",
+      "authToken": "YOUR_AUTH_TOKEN",
+      "from": "whatsapp:+14155238886",
+      "to": "whatsapp:+1XXXXXXXXXX"
+    },
+    "sms": {
+      "accountSid": "AC_YOUR_ACCOUNT_SID",
+      "authToken": "YOUR_AUTH_TOKEN",
+      "from": "+14155238886",
+      "to": "+1XXXXXXXXXX"
+    },
+    "slack": {
+      "botToken": "xoxb-YOUR-BOT-TOKEN",
+      "channelId": "C0XXXXXXXXX"
+    }
+  }
+}
